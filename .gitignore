@@ -1,0 +1,10 @@
+# Ignore everything in data except data/guid.db
+/data/*
+!guid.db
+
+# Virtual environments
+venv/
+.env
+
+# Python cache and compiled files
+__pycache__
